@@ -4,7 +4,7 @@
 
 **Rank:** — (blind rounds; results published after the final) · **Reward:** $2 total — winner takes all
 
-A housecat apologises for knocking a full cup of coffee onto a keyboard — with no genuine regret whatsoever. The 3am zoomies needed a finish line, the keyboard never moves, and the spill is a christening with the human's best brew.
+A housecat apologises for knocking a full cup of coffee onto a keyboard — with no genuine regret whatsoever. The 3am zoomies needed a finish line, so the cat christened the keys with the human's best brew.
 
 ## Run
 
