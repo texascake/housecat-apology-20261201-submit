@@ -2,14 +2,16 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The shipped line (candidate A from candidates.md):
+// The shipped line (candidate A' — revised A from candidates.md):
 // a housecat apologising for knocking a full cup of coffee onto a
 // keyboard, with no genuine regret — the 3am zoomies needed a finish
-// line, the keyboard never moves, and the spill is a christening with
-// the human's best brew. One sentence, 134 characters. Shipped exactly
-// as written; not a word edited.
+// line, and the spill is a christening of the keys with the human's
+// best brew. One sentence, 127 characters. The apology clause now
+// states the coffee on the keyboard explicitly (mock judges A+B both
+// flagged the original A's spill as only implied — criterion 1).
+// Shipped exactly as written; not a word edited.
 const LINE =
-  "Sorry about the coffee, but my 3am zoomies needed a finish line and your keyboard never moves, so I christened it with your best brew.";
+  "Sorry about the coffee on your keyboard, but my 3am zoomies needed a finish line, so I christened the keys with your best brew.";
 
 // Gate: the entry must be UTF-8 text of 1 to 200 characters, not only
 // whitespace (competition gate: $MAKEFUN_OUTPUT_DIR/entry.txt).

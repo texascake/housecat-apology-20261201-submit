@@ -38,10 +38,8 @@ words.
 
 ## Pick
 
-**A ships in `main.ts`.** It has the freshest angle (3am zoomies, zero field
-occurrences), the clearest feline logic (a moving cat needs a finish line;
-a stationary keyboard is the obvious one), and the last few words —
-"christened it with your best brew" — reframe the spill as a favour, which
-is exactly criterion 2 (unapologetic) landing on criterion 5 (final words
-land the joke). B is a close second; C's ending ("my company") is the
-softest of the three.
+**A ships in `main.ts` — REVISED to A' (127 characters) after the first mock-judge round.** Both blind judges agreed on one REAL defect in original A: the coffee reaching the keyboard was only implied ("christened it"), never stated — criterion 1, the first decider. A' keeps the zoomies angle, the favour framing and the christening punchline, but the apology clause now states it explicitly: "the coffee on your keyboard". The "your keyboard never moves" middle clause was dropped to keep the line clean in one breath.
+
+> Sorry about the coffee on your keyboard, but my 3am zoomies needed a finish line, so I christened the keys with your best brew.
+
+A' was re-judged blind against B and C by two fresh judges (docs/mock-a2.json, docs/mock-b2.json) — see docs/mock-judge.json.
